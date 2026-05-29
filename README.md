@@ -20,6 +20,4 @@ claims -  claim amount, year, and cause linked to each policy
 - Smokers showed a significantly higher claims rate than non-smokers
 - Policyholders aged 50 and above had the highest claims incidence across all age bands
 - Whole Life policies had a higher average claim amount compared to Term Assurance policies
-- The combination of smoker status and age 50+ consistently appeared in the highest risk claims
-
-- 
+- The combination of smoker status and age 50+ consistently appeared in the highest risk claims.
